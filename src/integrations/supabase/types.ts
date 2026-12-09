@@ -21,6 +21,7 @@ export type Database = {
           password_salt: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           password_hash?: string | null
@@ -46,6 +47,7 @@ export type Database = {
           local: string | null
           peca_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           data: string
@@ -91,6 +93,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ano?: string | null
           created_at?: string
@@ -123,8 +126,8 @@ export type Database = {
       }
       site_settings: {
         Row: {
-          diretores: Json
-          hero_images: Json
+          diretores: NonNullable<Json>
+          hero_images: NonNullable<Json>
           hero_subtitle: string | null
           hero_title: string | null
           id: number
@@ -134,9 +137,10 @@ export type Database = {
           sobre_titulo: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          diretores?: Json
-          hero_images?: Json
+          diretores?: NonNullable<Json>
+          hero_images?: NonNullable<Json>
           hero_subtitle?: string | null
           hero_title?: string | null
           id?: number
@@ -147,8 +151,8 @@ export type Database = {
           updated_at?: string
         }
         Update: {
-          diretores?: Json
-          hero_images?: Json
+          diretores?: NonNullable<Json>
+          hero_images?: NonNullable<Json>
           hero_subtitle?: string | null
           hero_title?: string | null
           id?: number
